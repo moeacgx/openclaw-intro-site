@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenClaw · 你的多渠道 AI Agent 网关</title>
+  <meta name="description" content="OpenClaw 是一个可自托管、多渠道、面向 AI Agent 的网关。一个 Gateway 连接 Telegram、Discord、WhatsApp、iMessage 等聊天渠道。" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">🦞 Self-hosted · Multi-channel · Agent-native</div>
+      <h1>OpenClaw</h1>
+      <p class="subtitle">一个可自托管的 AI Agent 网关，把 Telegram、Discord、WhatsApp、iMessage 等聊天入口统一接到你的智能助手上。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://docs.openclaw.ai" target="_blank" rel="noreferrer">查看官方文档</a>
+        <a class="btn" href="https://github.com/openclaw/openclaw" target="_blank" rel="noreferrer">GitHub 源码</a>
+      </div>
+      <div class="hero-grid">
+        <div class="stat"><strong>Any OS</strong><span>支持 Linux / macOS / Windows</span></div>
+        <div class="stat"><strong>Multi-channel</strong><span>统一接入多种聊天渠道</span></div>
+        <div class="stat"><strong>Agent-native</strong><span>天然适配工具、会话与多代理</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <h2>OpenClaw 是什么？</h2>
+          <p>OpenClaw 是一个 <strong>self-hosted gateway</strong>。你在自己的机器或服务器上运行一个 Gateway 进程，它就能成为消息渠道与 AI Agent 之间的桥梁。</p>
+          <p>它适合希望“随时随地给 AI 发消息”，同时又想保留数据控制权、运行自主权和多渠道整合能力的开发者与重度用户。</p>
+        </div>
+        <div class="panel">
+          <h3>它的核心差异</h3>
+          <ul>
+            <li>自托管：运行在你自己的硬件和账号体系里</li>
+            <li>多渠道：一个 Gateway 同时连接多个聊天平台</li>
+            <li>Agent 原生：内置工具调用、会话、节点、路由能力</li>
+            <li>开源：MIT 许可，社区驱动</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>核心能力</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>多渠道网关</h3>
+            <p>用一个 Gateway 统一接 Telegram、Discord、WhatsApp、iMessage 等消息入口。</p>
+          </article>
+          <article class="card">
+            <h3>多代理路由</h3>
+            <p>支持按 agent、workspace、sender 做会话隔离和路由，让不同助手各司其职。</p>
+          </article>
+          <article class="card">
+            <h3>Web Control UI</h3>
+            <p>浏览器里查看会话、配置、节点和状态，适合调试和日常管理。</p>
+          </article>
+          <article class="card">
+            <h3>移动节点</h3>
+            <p>可配对 iOS / Android 节点，实现 Canvas、截图、相机、设备操作等工作流。</p>
+          </article>
+          <article class="card">
+            <h3>媒体支持</h3>
+            <p>支持图片、音频、文档等消息形态，让聊天式工作流不只停留在纯文本。</p>
+          </article>
+          <article class="card">
+            <h3>插件扩展</h3>
+            <p>可通过插件扩展更多渠道与能力，形成自己的 AI 操作中枢。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>它如何工作？</h2>
+        <div class="diagram panel">
+          <div>聊天平台 / 插件</div>
+          <div class="arrow">→</div>
+          <div>OpenClaw Gateway</div>
+          <div class="arrow">→</div>
+          <div>AI Agent / CLI / Web UI / Mobile Nodes</div>
+        </div>
+        <p class="muted">Gateway 是整个系统的单一事实来源，负责会话、路由和渠道连接。</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container two-col">
+        <div>
+          <h2>快速开始</h2>
+          <ol class="steps">
+            <li>安装 OpenClaw：<code>npm install -g openclaw@latest</code></li>
+            <li>执行引导：<code>openclaw onboard --install-daemon</code></li>
+            <li>打开控制台：<code>openclaw dashboard</code></li>
+            <li>接入 Telegram 等渠道后，直接从手机给你的 Agent 发消息</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>适合谁？</h3>
+          <ul>
+            <li>想把 AI 助手放进聊天软件里的人</li>
+            <li>需要多渠道统一接入的开发者/极客</li>
+            <li>希望数据与权限掌握在自己手里的团队</li>
+            <li>想长期运行多 agent 工作流的重度用户</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>进一步了解</h2>
+        <div class="links">
+          <a href="https://docs.openclaw.ai/start/getting-started" target="_blank" rel="noreferrer">Getting Started</a>
+          <a href="https://docs.openclaw.ai/channels/telegram" target="_blank" rel="noreferrer">Telegram 渠道说明</a>
+          <a href="https://docs.openclaw.ai/nodes" target="_blank" rel="noreferrer">Nodes 与移动设备</a>
+          <a href="https://docs.openclaw.ai/gateway/security" target="_blank" rel="noreferrer">安全与网关配置</a>
+          <a href="https://discord.com/invite/clawd" target="_blank" rel="noreferrer">社区 Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Built as a pure static site for GitHub Pages · 内容整理基于 OpenClaw 官方文档公开介绍</p>
+    </div>
+  </footer>
+</body>
+</html>
